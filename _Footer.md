@@ -1,6 +1,8 @@
 1Ra pregunta Flask Tutorial
-Flask es un proyecto destinado a las paginas web.
+
 Explorar. Diferentes tipos de ficheros hay, para que pueden servir y que tipo de ficheros hay.
+
+Flask es un proyecto destinado a las paginas web.
 hay 2 carpetas llamadas flaskr y test, 
 4 ficheros,
 uno empieza por punto, lo que lo hace un comando oculto, seguido de .gitignore.
